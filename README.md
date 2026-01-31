@@ -1,4 +1,4 @@
-# Gestion Appartement (PHP natif)
+# Gestion Appartement
 
 Application web de gestion locative modernisée en PHP natif (sans framework) avec architecture MVC légère, sécurité (CSRF, sessions, password_hash), et base MySQL/MariaDB.
 
@@ -42,7 +42,7 @@ Application web de gestion locative modernisée en PHP natif (sans framework) av
 ## Structure du projet
 - `public/` : point d’entrée (`index.php`), assets, `.htaccess`
 - `app/` : Core, Controllers, Models, Views
-- `sql/` : `schema.sql` + `seed.php`
+- `sql/` : `schema.sql` et `seed.php`
 - `storage/` : logs/uploads
 
 ## Workflow rapide
@@ -62,4 +62,4 @@ Application web de gestion locative modernisée en PHP natif (sans framework) av
 Le legacy fourni couvre surtout la gestion des contrats et des entités de base. Certaines pages (rapports, dashboard, maintenance) n’étaient pas détaillées, donc une implémentation standard a été ajoutée (filtres simples, export CSV, métriques principales) pour une app prête à l’emploi.
 
 ## Optionnel: Docker
-Un `docker-compose.yml` peut être ajouté si besoin pour MySQL + PHP.
+Un `docker-compose.yml` peut être ajouté si besoin pour MySQL et PHP.
